@@ -1,0 +1,101 @@
+# ROS2 Build Artifacts
+build/
+install/
+log/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+!CMakeLists.txt
+!*.cmake
+Makefile
+
+# Compiled Object files
+*.o
+*.obj
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug files
+*.dSYM/
+*.su
+
+# ROS1 (in case of mixed workspace)
+devel/
+devel_isolated/
+build_isolated/
+install_isolated/
+
+# Catkin (ROS1)
+.catkin_workspace
+CATKIN_IGNORE
+
+# Testing
+*.test
+*.gcda
+*.gcno
+*.gcov
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Log files
+*.log
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux specific
+.directory
+.Trash-*
+
+# macOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
+
+# Documentation build (if using Doxygen/Sphinx)
+docs/_build/
+docs/build/
+
+# Rosbag files (can be large)
+*.bag
+*.bag.active
+
+# URDF/Xacro generated files (if any)
+*.urdf.xacro.autosave
+
+# Gazebo
+*.world~
