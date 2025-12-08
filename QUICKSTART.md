@@ -19,7 +19,7 @@ Copy your workspace to WSL's native file system:
 wsl -d Ubuntu
 
 # Copy workspace to WSL home directory
-cp -r /mnt/d/Learn\ Robotics/getting-started-ros ~/ros2_ws
+cp -r /mnt/d/Learn\ Robotics/getting-started-ros2 ~/ros2_ws
 cd ~/ros2_ws
 
 # Build
@@ -57,7 +57,7 @@ wsl -d Ubuntu
 
 4. Then try building again:
 ```bash
-cd /mnt/d/Learn\ Robotics/getting-started-ros
+cd /mnt/d/Learn\ Robotics/getting-started-ros2
 source /opt/ros/jazzy/setup.bash
 colcon build --symlink-install
 ```
@@ -74,7 +74,7 @@ wsl -d Ubuntu
 source ~/.bashrc
 
 # Navigate to workspace
-cd /mnt/d/Learn\ Robotics/getting-started-ros
+cd /mnt/d/Learn\ Robotics/getting-started-ros2
 
 # Build packages
 source /opt/ros/jazzy/setup.bash

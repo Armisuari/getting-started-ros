@@ -14,7 +14,7 @@ A hands-on learning workspace for ROS2 (Robot Operating System 2) using WSL Ubun
 ### 1. Install ROS2 Jazzy
 
 ```bash
-cd /mnt/d/Learn\ Robotics/getting-started-ros
+cd /mnt/d/Learn\ Robotics/getting-started-ros2
 chmod +x setup_ros2.sh
 ./setup_ros2.sh
 ```
@@ -39,7 +39,7 @@ chmod +x setup_gazebo.sh
 ### 3. Build the Workspace
 
 ```bash
-cd /mnt/d/Learn\ Robotics/getting-started-ros
+cd /mnt/d/Learn\ Robotics/getting-started-ros2
 source /opt/ros/jazzy/setup.bash
 colcon build
 source install/setup.bash
